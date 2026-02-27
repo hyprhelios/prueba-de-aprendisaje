@@ -1,0 +1,4 @@
+# Dashboard de Criptografía
+# Requiere: streamlit
+
+streamlit>=1.28.0
